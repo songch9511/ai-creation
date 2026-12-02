@@ -19,7 +19,9 @@ Scene builder 프롬프트(튜토리얼 화면 그대로):
 
 ## 보기
 
-`site/` 폴더를 웹 서버로 열어야 합니다(파일을 직접 열면 영상 미리 받기가 동작하지 않아 스크롤이 덜 부드럽습니다).
+라이브: [London](https://songch9511.github.io/ai-creation/flightscanner-landing/site/) · [Tokyo](https://songch9511.github.io/ai-creation/flightscanner-landing/site/?to=tokyo)
+
+내 컴퓨터에서 볼 때는 `site/` 폴더를 웹 서버로 열어야 합니다(파일을 직접 열면 영상 미리 받기가 동작하지 않아 스크롤이 덜 부드럽습니다).
 
 ```bash
 python3 -m http.server 4173 --directory site
