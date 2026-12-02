@@ -1,0 +1,30 @@
+{
+  "name": "taskforce-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 8780",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 8780",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --import ./tests/support/register.mjs --test tests/*.test.ts",
+    "sync-legal": "node scripts/sync-legal.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "5.3.0",
+    "@fontsource/ibm-plex-sans-kr": "5.3.0",
+    "next": "16.3.6",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}

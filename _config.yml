@@ -1,0 +1,4 @@
+# GitHub Pages renders the root README as the index page.
+# Works kept here as source only are not served as pages: read them on GitHub instead.
+exclude:
+  - taskforce-website

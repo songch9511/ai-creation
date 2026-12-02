@@ -1,0 +1,571 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-09-29T13:11:45Z",
+  "title": "Design System: Taskforce Website",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "primary",
+        "displayName": "Ink",
+        "canonical": "#1d1d1f",
+        "tonalRamp": [
+          "#0b0b0d",
+          "#212123",
+          "#3a3a3c",
+          "#555557",
+          "#808082",
+          "#adadb0",
+          "#d1d1d3",
+          "#eeeef1"
+        ]
+      },
+      "ink-hover": {
+        "role": "primary",
+        "displayName": "Pressed Black",
+        "canonical": "#000000",
+        "tonalRamp": [
+          "#0b0b0d",
+          "#212123",
+          "#3a3a3c",
+          "#555557",
+          "#808082",
+          "#adadb0",
+          "#d1d1d3",
+          "#eeeef1"
+        ]
+      },
+      "marker-yellow": {
+        "role": "secondary",
+        "displayName": "Marker Yellow",
+        "canonical": "#fbe49a",
+        "tonalRamp": [
+          "#100b00",
+          "#2a2101",
+          "#473902",
+          "#675300",
+          "#947f35",
+          "#c3ad64",
+          "#e7d087",
+          "#ffeeb9"
+        ]
+      },
+      "loop-tan": {
+        "role": "secondary",
+        "displayName": "Loop Tan",
+        "canonical": "#d4bb98",
+        "tonalRamp": [
+          "#120900",
+          "#2f1e01",
+          "#4b3616",
+          "#675131",
+          "#937c5b",
+          "#c2aa87",
+          "#e6cda9",
+          "#ffebd1"
+        ]
+      },
+      "off-blue": {
+        "role": "tertiary",
+        "displayName": "Off-Blue",
+        "canonical": "#4a6fa5",
+        "tonalRamp": [
+          "#000a22",
+          "#001f4c",
+          "#173a6b",
+          "#325589",
+          "#5c81b9",
+          "#88b0ea",
+          "#b5d3ff",
+          "#e5effe"
+        ]
+      },
+      "selected-row": {
+        "role": "tertiary",
+        "displayName": "Selected Row",
+        "canonical": "#edf1f7",
+        "tonalRamp": [
+          "#000a22",
+          "#001f4c",
+          "#173a6b",
+          "#325589",
+          "#5c81b9",
+          "#88b0ea",
+          "#b5d3ff",
+          "#e5effe"
+        ]
+      },
+      "canvas-cream": {
+        "role": "neutral",
+        "displayName": "Cream Canvas",
+        "canonical": "#fcf9f4",
+        "tonalRamp": [
+          "#0d0b08",
+          "#23211e",
+          "#3c3a36",
+          "#575551",
+          "#82807b",
+          "#b0ada9",
+          "#d3d0cc",
+          "#f1eee9"
+        ]
+      },
+      "sand": {
+        "role": "neutral",
+        "displayName": "Sand",
+        "canonical": "#f5ede2",
+        "tonalRamp": [
+          "#0f0a04",
+          "#262119",
+          "#403931",
+          "#5b544b",
+          "#867f75",
+          "#b4ada2",
+          "#d8d0c5",
+          "#f5ede2"
+        ]
+      },
+      "paper-white": {
+        "role": "neutral",
+        "displayName": "Paper White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0d0b07",
+          "#24211d",
+          "#3d3a35",
+          "#585550",
+          "#83807a",
+          "#b1ada8",
+          "#d4d0ca",
+          "#f2eee8"
+        ]
+      },
+      "warm-gray": {
+        "role": "neutral",
+        "displayName": "Warm Gray",
+        "canonical": "#67625b",
+        "tonalRamp": [
+          "#0e0a06",
+          "#25211b",
+          "#3e3a33",
+          "#59544e",
+          "#857f78",
+          "#b3ada5",
+          "#d6d0c8",
+          "#f3eee5"
+        ]
+      },
+      "warm-hairline": {
+        "role": "neutral",
+        "displayName": "Warm Hairline",
+        "canonical": "rgba(60, 44, 24, 0.12)",
+        "tonalRamp": [
+          "#130900",
+          "#2d1e0a",
+          "#483723",
+          "#63523d",
+          "#907d66",
+          "#beaa93",
+          "#e2cdb5",
+          "#feebd5"
+        ]
+      },
+      "grid-line": {
+        "role": "neutral",
+        "displayName": "Grid Line",
+        "canonical": "rgba(60, 44, 24, 0.1)",
+        "tonalRamp": [
+          "#130900",
+          "#2d1e0a",
+          "#483723",
+          "#63523d",
+          "#907d66",
+          "#beaa93",
+          "#e2cdb5",
+          "#feebd5"
+        ]
+      },
+      "app-gray": {
+        "role": "neutral",
+        "displayName": "App Gray",
+        "canonical": "#636366",
+        "tonalRamp": [
+          "#0b0b0d",
+          "#212124",
+          "#3a3a3d",
+          "#555558",
+          "#808083",
+          "#adadb1",
+          "#d0d0d4",
+          "#eeeef1"
+        ]
+      },
+      "app-surface": {
+        "role": "neutral",
+        "displayName": "App Surface",
+        "canonical": "#f5f5f7",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#212123",
+          "#3a3a3c",
+          "#555557",
+          "#808082",
+          "#aeaeaf",
+          "#d1d1d3",
+          "#eeeef0"
+        ]
+      },
+      "app-hairline": {
+        "role": "neutral",
+        "displayName": "App Hairline",
+        "canonical": "#e0e0e0",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#222222",
+          "#3a3a3a",
+          "#555555",
+          "#808080",
+          "#aeaeae",
+          "#d1d1d1",
+          "#eeeeee"
+        ]
+      },
+      "overdue-red": {
+        "role": "neutral",
+        "displayName": "Overdue Red",
+        "canonical": "#d70015",
+        "tonalRamp": [
+          "#1f0000",
+          "#470002",
+          "#730107",
+          "#a3000d",
+          "#e82728",
+          "#fe8579",
+          "#ffbfb6",
+          "#fee9e6"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The hero headline only (68/76, 500)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "The closing call to action (56/64, 500)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Centered section titles (44/52, 500)."
+      },
+      "card-title": {
+        "displayName": "Card Title",
+        "purpose": "Claim card headings (26/32, 500)."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The subhead under the headline, Warm Gray."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Paragraphs and privacy promises (17/26)."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Capsule labels, wordmark and small titles at 600."
+      },
+      "button-small": {
+        "displayName": "Button Small",
+        "purpose": "The nav capsule (15/20, 600)."
+      },
+      "nav": {
+        "displayName": "Nav",
+        "purpose": "Nav links and the pill link (15/20)."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Footer copy and disclosure (13/18)."
+      },
+      "app-title": {
+        "displayName": "App Title",
+        "purpose": "SF Pro task titles inside app replicas."
+      },
+      "app-body": {
+        "displayName": "App Body",
+        "purpose": "SF Pro quotes and launcher rows inside app replicas."
+      },
+      "app-meta": {
+        "displayName": "App Meta",
+        "purpose": "SF Pro due dates and 'date · source' meta inside app replicas."
+      }
+    },
+    "shadows": [
+      {
+        "name": "window",
+        "value": "0 1px 3px rgba(40, 30, 15, 0.08), 0 28px 64px -28px rgba(40, 30, 15, 0.28)",
+        "purpose": "The meeting-note window floating on the canvas."
+      },
+      {
+        "name": "float",
+        "value": "0 1px 2px rgba(40, 30, 15, 0.08), 0 16px 40px -12px rgba(40, 30, 15, 0.26)",
+        "purpose": "Launcher, source tiles, source bubbles and the mark tile: things that float over another surface."
+      },
+      {
+        "name": "launcher-edge",
+        "value": "0 0 0 0.5px rgba(0, 0, 0, 0.08)",
+        "purpose": "Half-pixel edge added to the launcher, as macOS draws its windows."
+      },
+      {
+        "name": "nav-hairline",
+        "value": "0 1px 0 rgba(60, 44, 24, 0.12)",
+        "purpose": "Fades in under the nav over the first 80px of scroll."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "The only easing; exponential ease-out for every transition and animation."
+      },
+      {
+        "name": "state-transition",
+        "value": "160ms",
+        "purpose": "Button and pill-link hover and press."
+      },
+      {
+        "name": "blur-rise",
+        "value": "1000ms, from opacity 0, translateY(24px), blur(10px); delays 0/120/240ms",
+        "purpose": "Hero headline, lead and CTA row on load; section titles on scroll."
+      },
+      {
+        "name": "scene-rise",
+        "value": "1400ms, delay 360ms, from opacity 0, translateY(64px)",
+        "purpose": "The note-and-launcher scene on load."
+      },
+      {
+        "name": "draw-line",
+        "value": "1100ms, delay 700ms, stroke-dashoffset 1 to 0 (pathLength 1)",
+        "purpose": "The loop around the headline word on load; privacy icons on scroll."
+      },
+      {
+        "name": "sweep-marker",
+        "value": "700ms, delays 1500ms (note) and 2000ms (launcher), background-size 0% to 100%",
+        "purpose": "The highlighter painting the promise line, then the same quote on the task."
+      },
+      {
+        "name": "scene-open",
+        "value": "scroll(root) 0-60vh, rotate x 14deg to 0, scale 0.95 to 1, origin 50% 100%, perspective 2200px",
+        "purpose": "The hero scene opens like a lid as the page scrolls."
+      },
+      {
+        "name": "lift-off",
+        "value": "scroll(root) 0-90vh, translate 0 to -72px, from 768px up",
+        "purpose": "The launcher lifts off the note."
+      },
+      {
+        "name": "card-rise",
+        "value": "view() entry 0-70%, staggered +10% per card, from opacity 0, translateY(80px), scale 0.97",
+        "purpose": "Claim cards rising one after another; each white panel then slides up out of its card."
+      },
+      {
+        "name": "gather-in",
+        "value": "view-timeline --sources, entry 20% to cover 50%, from translate (--from-x, --from-y), scale 0.85",
+        "purpose": "The three services gathering in from their own edges."
+      },
+      {
+        "name": "light-up",
+        "value": "view-timeline --lit, entry 40% to cover 40%, background-size 0% to 100%",
+        "purpose": "The sources paragraph lighting line by line (accepted gradient-text exception)."
+      },
+      {
+        "name": "motion-gate",
+        "value": "@supports (animation-timeline: view()) and @media (prefers-reduced-motion: no-preference)",
+        "purpose": "All scroll-tied motion is gated; the load sequence needs only the media query. Otherwise everything is visible."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "max-width 767px"
+      },
+      {
+        "name": "single-column",
+        "value": "max-width 899px"
+      },
+      {
+        "name": "sources-stack",
+        "value": "max-width 959px"
+      },
+      {
+        "name": "tablet",
+        "value": "max-width 1099px"
+      },
+      {
+        "name": "sources-tight",
+        "value": "min-width 960px and max-width 1179px"
+      },
+      {
+        "name": "content-max",
+        "value": "1200px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The page's only action: an ink capsule that joins the TestFlight beta.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Join the TestFlight beta</a>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;padding:14px 28px;border-radius:999px;background:var(--fill-inverse,#1d1d1f);color:var(--text-inverse,#fff);font:600 17px/22px var(--font-brand,\"IBM Plex Sans KR\",-apple-system,BlinkMacSystemFont,\"Apple SD Gothic Neo\",\"Noto Sans KR\",sans-serif);letter-spacing:0;text-decoration:none;white-space:nowrap;transition:background-color 160ms cubic-bezier(.22,1,.36,1),transform 160ms cubic-bezier(.22,1,.36,1)}.ds-btn-primary:hover{background:#000}.ds-btn-primary:active{transform:scale(.98)}.ds-btn-primary:focus-visible{outline:2px solid var(--text-primary,#1d1d1f);outline-offset:3px}"
+    },
+    {
+      "name": "Status Label",
+      "kind": "button",
+      "refersTo": "button-soon",
+      "description": "Stands in for the capsule until the TestFlight link exists: sand, no ink, no pointer, not a control.",
+      "html": "<span class=\"ds-btn-soon\">Coming soon</span>",
+      "css": ".ds-btn-soon{display:inline-flex;align-items:center;justify-content:center;padding:14px 28px;border-radius:999px;background:var(--bg-sand,#f5ede2);color:var(--text-secondary,#67625b);font:600 17px/22px var(--font-brand,\"IBM Plex Sans KR\",-apple-system,BlinkMacSystemFont,\"Apple SD Gothic Neo\",\"Noto Sans KR\",sans-serif);letter-spacing:0;white-space:nowrap;cursor:default}"
+    },
+    {
+      "name": "Pill Link",
+      "kind": "button",
+      "refersTo": "pill-link",
+      "description": "Secondary link: a bordered ink capsule with a chevron that fills ink on hover.",
+      "html": "<a class=\"ds-pill-link\" href=\"#\">Privacy policy<svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"m6 3.5 4.5 4.5L6 12.5\"/></svg></a>",
+      "css": ".ds-pill-link{display:inline-flex;align-items:center;gap:4px;padding:7px 12px 7px 16px;border:1px solid var(--text-primary,#1d1d1f);border-radius:999px;color:var(--text-primary,#1d1d1f);font:400 15px/20px var(--font-brand,\"IBM Plex Sans KR\",-apple-system,BlinkMacSystemFont,\"Apple SD Gothic Neo\",\"Noto Sans KR\",sans-serif);letter-spacing:-.005em;text-decoration:none;transition:background-color 160ms cubic-bezier(.22,1,.36,1),color 160ms cubic-bezier(.22,1,.36,1)}.ds-pill-link svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.ds-pill-link:hover{background:var(--fill-inverse,#1d1d1f);color:var(--text-inverse,#fff)}.ds-pill-link:focus-visible{outline:2px solid var(--text-primary,#1d1d1f);outline-offset:3px}"
+    },
+    {
+      "name": "Navigation Bar",
+      "kind": "nav",
+      "refersTo": "site-header",
+      "description": "Sticky 64px bar on cream: mark and wordmark, two anchors, the small ink capsule.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-nav-logo\" href=\"#\"><svg class=\"ds-nav-mark\" viewBox=\"0 0 72.025 51.025\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M72.0125 0.0125H44.8125C27.1425 0.0125 12.8125 14.3425 12.8125 32.0125V36.7125H20.8125V32.0125C20.8125 18.7525 31.5525 8.0125 44.8125 8.0125H72.0125V0.0125Z\"/><path fill=\"currentColor\" d=\"M0.0125 51.0125H27.2125C44.8825 51.0125 59.2125 36.6825 59.2125 19.0125V14.3125H51.2125V19.0125C51.2125 32.2725 40.4725 43.0125 27.2125 43.0125H0.0125V51.0125Z\"/></svg><span>Taskforce</span></a><nav class=\"ds-nav-links\"><a href=\"#\">How it works</a><a href=\"#\">Privacy</a></nav><a class=\"ds-nav-cta\" href=\"#\">Join the TestFlight beta</a></header>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:48px;height:64px;padding:0 20px;background:rgba(252,249,244,.88);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);color:var(--text-primary,#1d1d1f);font-family:var(--font-brand,\"IBM Plex Sans KR\",-apple-system,BlinkMacSystemFont,\"Apple SD Gothic Neo\",\"Noto Sans KR\",sans-serif)}.ds-nav-logo{display:inline-flex;align-items:center;gap:5.6px;color:inherit;font-size:18.67px;font-weight:600;line-height:1;letter-spacing:-.01em;text-decoration:none}.ds-nav-mark{width:25.667px;height:18.2px}.ds-nav-links{display:flex;flex:1;gap:32px;font-size:15px;line-height:20px;letter-spacing:-.005em}.ds-nav-links a{color:inherit;text-decoration:none;white-space:nowrap}.ds-nav-links a:hover{text-decoration:underline;text-underline-offset:3px}.ds-nav-cta{padding:8px 18px;border-radius:999px;background:var(--fill-inverse,#1d1d1f);color:var(--text-inverse,#fff);font-size:15px;font-weight:600;line-height:20px;text-decoration:none;white-space:nowrap;transition:background-color 160ms cubic-bezier(.22,1,.36,1)}.ds-nav-cta:hover{background:#000}.ds-nav a:focus-visible{outline:2px solid var(--text-primary,#1d1d1f);outline-offset:3px;border-radius:6px}"
+    },
+    {
+      "name": "Marked Note Line",
+      "kind": "custom",
+      "refersTo": "marker",
+      "description": "The highlighter: marker yellow painted behind the promise line, mirrored on the task's quote.",
+      "html": "<ul class=\"ds-note\"><li>Pilot results are in.</li><li><b>You:</b> <mark class=\"ds-marker\">I’ll send the proposal by Friday.</mark></li></ul>",
+      "css": ".ds-note{margin:0;padding-left:22px;color:#37352f;font:400 16px/26px var(--font-app,-apple-system,BlinkMacSystemFont,\"SF Pro Text\",system-ui,\"Helvetica Neue\",Arial,sans-serif)}.ds-note li+li{margin-top:6px}.ds-note b{font-weight:600}.ds-marker{padding:0 2px;border-radius:3px;background:linear-gradient(var(--marker,#fbe49a),var(--marker,#fbe49a)) no-repeat 0 60%/100% 78%;color:inherit}"
+    },
+    {
+      "name": "Mac Launcher",
+      "kind": "custom",
+      "refersTo": "launcher",
+      "description": "The floating Option+Space launcher: search, the Now list, the selected row washed off-blue with its source line, keycap footer.",
+      "html": "<div class=\"ds-launcher\"><div class=\"ds-launcher-search\"><svg viewBox=\"0 0 20 20\" aria-hidden=\"true\"><circle cx=\"8.5\" cy=\"8.5\" r=\"5.5\"/><path d=\"m12.5 12.5 4 4\"/></svg><span>Search</span></div><p class=\"ds-launcher-label\">Now</p><div class=\"ds-launcher-row ds-selected\"><div class=\"ds-launcher-main\"><span class=\"ds-check\"></span><span class=\"ds-launcher-title\">Send the proposal to Alex</span><span class=\"ds-launcher-due\">Fri</span></div><div class=\"ds-launcher-detail\"><div class=\"ds-evidence\"><span class=\"ds-source-icon\"><svg class=\"ds-glyph\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M6.22951 6.10387C6.60251 6.40687 6.74251 6.38387 7.44351 6.33687L14.051 5.94037C14.191 5.94037 14.0745 5.80037 14.028 5.77737L12.93 4.98387C12.72 4.82087 12.4395 4.63387 11.9025 4.68037L5.50501 5.14737C5.27201 5.17037 5.22501 5.28737 5.31801 5.38037L6.22951 6.10387ZM6.62601 7.64387V14.5959C6.62601 14.9694 6.81251 15.1094 7.23301 15.0859L14.4945 14.6659C14.915 14.6429 14.962 14.3859 14.962 14.0824V7.17687C14.962 6.87387 14.8455 6.71037 14.588 6.73337L6.99951 7.17687C6.71951 7.20037 6.62601 7.34087 6.62601 7.64387ZM13.7945 8.01637C13.841 8.22637 13.7945 8.43637 13.5845 8.46037L13.2345 8.53037V13.6624C12.9305 13.8259 12.6505 13.9194 12.417 13.9194C12.043 13.9194 11.9495 13.8024 11.6695 13.4529L9.381 9.85986V13.3359L10.105 13.4999C10.105 13.4999 10.105 13.9199 9.521 13.9199L7.91 14.0129C7.8635 13.9199 7.91 13.6864 8.0735 13.6399L8.4935 13.5234V8.92687L7.911 8.87987C7.864 8.66987 7.981 8.36687 8.3075 8.34337L10.0355 8.22687L12.4175 11.8664V8.64637L11.81 8.57687C11.7635 8.31987 11.95 8.13337 12.1835 8.11037L13.7945 8.01637ZM4.96801 4.51737L11.623 4.02738C12.44 3.95738 12.6505 4.00388 13.164 4.37738L15.2885 5.87037C15.6385 6.12687 15.7555 6.19687 15.7555 6.47687V14.6659C15.7555 15.1789 15.569 15.4829 14.9155 15.5289L7.18651 15.9959C6.69651 16.0194 6.46251 15.9494 6.20551 15.6224L4.64101 13.5924C4.36101 13.2189 4.24451 12.9394 4.24451 12.6124V5.33337C4.24451 4.91387 4.43151 4.56337 4.96801 4.51737Z\"/></svg></span><div><p class=\"ds-evidence-quote\"><mark class=\"ds-marker\">“I’ll send the proposal by Friday.”</mark></p><p class=\"ds-evidence-meta\">Sep 22 · Weekly sync</p></div></div></div></div><div class=\"ds-launcher-row\"><div class=\"ds-launcher-main\"><span class=\"ds-check\"></span><span class=\"ds-launcher-title\">Share feedback on the contract</span><span class=\"ds-launcher-due\">Wed</span></div></div><div class=\"ds-launcher-footer\"><span>Open <kbd>↵</kbd></span><span>Actions <kbd>⌘K</kbd></span></div></div>",
+      "css": ".ds-launcher{box-sizing:border-box;width:460px;max-width:100%;padding:8px;border-radius:18px;background:rgba(255,255,255,.97);box-shadow:var(--shadow-float,0 1px 2px rgba(40,30,15,.08),0 16px 40px -12px rgba(40,30,15,.26)),0 0 0 .5px rgba(0,0,0,.08);font-family:var(--font-app,-apple-system,BlinkMacSystemFont,\"SF Pro Text\",system-ui,\"Helvetica Neue\",Arial,sans-serif);color:#1d1d1f}.ds-launcher-search{display:flex;align-items:center;gap:10px;height:48px;margin-bottom:6px;padding:0 12px;border-bottom:1px solid #e0e0e0;color:#636366;font-size:18px;line-height:22px}.ds-launcher-search svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}.ds-launcher-label{margin:0;padding:6px 12px 4px;color:#636366;font-size:12px;font-weight:600;line-height:16px}.ds-launcher-row{padding:0 12px;border-radius:10px}.ds-launcher-row.ds-selected{background:rgba(74,111,165,.12)}.ds-launcher-main{display:flex;align-items:center;gap:12px;min-height:40px}.ds-check{box-sizing:border-box;flex:none;width:18px;height:18px;border:1.5px solid #636366;border-radius:50%}.ds-launcher-title{flex:1;min-width:0;overflow:hidden;font-size:15px;line-height:20px;letter-spacing:-.24px;text-overflow:ellipsis;white-space:nowrap}.ds-launcher-due{flex:none;color:#636366;font-size:13px;line-height:18px}.ds-launcher-detail{padding:2px 0 12px 30px}.ds-launcher-footer{display:flex;justify-content:flex-end;gap:16px;margin-top:6px;padding:10px 12px 4px;border-top:1px solid #e0e0e0;color:#636366;font-size:12px;line-height:16px}.ds-launcher-footer kbd{margin-left:4px;padding:1px 6px;border-radius:5px;background:#f2f2f4;color:#636366;font:11px var(--font-app,-apple-system,BlinkMacSystemFont,\"SF Pro Text\",system-ui,\"Helvetica Neue\",Arial,sans-serif)}.ds-glyph{display:block;width:100%;height:100%}.ds-evidence{display:flex;align-items:flex-start;gap:12px;font-family:var(--font-app,-apple-system,BlinkMacSystemFont,\"SF Pro Text\",system-ui,\"Helvetica Neue\",Arial,sans-serif);color:#1d1d1f}.ds-source-icon{box-sizing:border-box;flex:none;width:20px;height:20px;margin-top:1px;border:1px solid #e0e0e0;border-radius:5px;background:#fff;color:#1d1d1f;overflow:hidden}.ds-evidence-quote{margin:0;font-size:15px;line-height:20px;letter-spacing:-.24px}.ds-evidence-meta{margin:2px 0 0;color:#636366;font-size:13px;line-height:18px;letter-spacing:-.08px}.ds-marker{padding:0 2px;border-radius:3px;background:linear-gradient(var(--marker,#fbe49a),var(--marker,#fbe49a)) no-repeat 0 60%/100% 78%;color:inherit}"
+    },
+    {
+      "name": "Claim Card",
+      "kind": "card",
+      "refersTo": "claim-card",
+      "description": "Sand card: a centered 26px heading over a white app panel that bleeds off the card's bottom edge.",
+      "html": "<article class=\"ds-claim\"><h3>Every task shows the line it came from.</h3><div class=\"ds-claim-visual\"><div class=\"ds-task\"><span class=\"ds-task-check\"></span><div><p class=\"ds-task-title\">Send the proposal to Alex</p><p class=\"ds-task-due\">Fri</p></div></div><div class=\"ds-evidence\"><span class=\"ds-source-icon\"><svg class=\"ds-glyph\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M6.22951 6.10387C6.60251 6.40687 6.74251 6.38387 7.44351 6.33687L14.051 5.94037C14.191 5.94037 14.0745 5.80037 14.028 5.77737L12.93 4.98387C12.72 4.82087 12.4395 4.63387 11.9025 4.68037L5.50501 5.14737C5.27201 5.17037 5.22501 5.28737 5.31801 5.38037L6.22951 6.10387ZM6.62601 7.64387V14.5959C6.62601 14.9694 6.81251 15.1094 7.23301 15.0859L14.4945 14.6659C14.915 14.6429 14.962 14.3859 14.962 14.0824V7.17687C14.962 6.87387 14.8455 6.71037 14.588 6.73337L6.99951 7.17687C6.71951 7.20037 6.62601 7.34087 6.62601 7.64387ZM13.7945 8.01637C13.841 8.22637 13.7945 8.43637 13.5845 8.46037L13.2345 8.53037V13.6624C12.9305 13.8259 12.6505 13.9194 12.417 13.9194C12.043 13.9194 11.9495 13.8024 11.6695 13.4529L9.381 9.85986V13.3359L10.105 13.4999C10.105 13.4999 10.105 13.9199 9.521 13.9199L7.91 14.0129C7.8635 13.9199 7.91 13.6864 8.0735 13.6399L8.4935 13.5234V8.92687L7.911 8.87987C7.864 8.66987 7.981 8.36687 8.3075 8.34337L10.0355 8.22687L12.4175 11.8664V8.64637L11.81 8.57687C11.7635 8.31987 11.95 8.13337 12.1835 8.11037L13.7945 8.01637ZM4.96801 4.51737L11.623 4.02738C12.44 3.95738 12.6505 4.00388 13.164 4.37738L15.2885 5.87037C15.6385 6.12687 15.7555 6.19687 15.7555 6.47687V14.6659C15.7555 15.1789 15.569 15.4829 14.9155 15.5289L7.18651 15.9959C6.69651 16.0194 6.46251 15.9494 6.20551 15.6224L4.64101 13.5924C4.36101 13.2189 4.24451 12.9394 4.24451 12.6124V5.33337C4.24451 4.91387 4.43151 4.56337 4.96801 4.51737Z\"/></svg></span><div><p class=\"ds-evidence-quote\"><mark class=\"ds-marker\">“I’ll send the proposal by Friday.”</mark></p><p class=\"ds-evidence-meta\">Sep 22 · Weekly sync</p></div></div></div></article>",
+      "css": ".ds-claim{box-sizing:border-box;display:flex;flex-direction:column;gap:32px;width:360px;max-width:100%;padding:44px 32px 0;overflow:clip;border-radius:20px;background:var(--bg-sand,#f5ede2);color:var(--text-primary,#1d1d1f);text-align:center;font-family:var(--font-brand,\"IBM Plex Sans KR\",-apple-system,BlinkMacSystemFont,\"Apple SD Gothic Neo\",\"Noto Sans KR\",sans-serif)}.ds-claim h3{margin:0;min-height:64px;font-size:26px;font-weight:500;line-height:32px;letter-spacing:-.016em;text-wrap:balance}.ds-claim-visual{box-sizing:border-box;display:flex;flex-direction:column;gap:8px;min-height:200px;padding:20px 20px 28px;border-radius:14px 14px 0 0;background:#fff;text-align:left;font-family:var(--font-app,-apple-system,BlinkMacSystemFont,\"SF Pro Text\",system-ui,\"Helvetica Neue\",Arial,sans-serif)}.ds-task{display:flex;align-items:flex-start;gap:12px}.ds-task-check{box-sizing:border-box;flex:none;width:22px;height:22px;margin-top:13px;border:1.5px solid #636366;border-radius:50%}.ds-task-title{margin:12px 0 0;font-size:17px;line-height:22px;letter-spacing:-.374px}.ds-task-due{margin:2px 0 12px;color:#636366;font-size:13px;line-height:18px;letter-spacing:-.08px}.ds-glyph{display:block;width:100%;height:100%}.ds-evidence{display:flex;align-items:flex-start;gap:12px;font-family:var(--font-app,-apple-system,BlinkMacSystemFont,\"SF Pro Text\",system-ui,\"Helvetica Neue\",Arial,sans-serif);color:#1d1d1f}.ds-source-icon{box-sizing:border-box;flex:none;width:20px;height:20px;margin-top:1px;border:1px solid #e0e0e0;border-radius:5px;background:#fff;color:#1d1d1f;overflow:hidden}.ds-evidence-quote{margin:0;font-size:15px;line-height:20px;letter-spacing:-.24px}.ds-evidence-meta{margin:2px 0 0;color:#636366;font-size:13px;line-height:18px;letter-spacing:-.08px}.ds-marker{padding:0 2px;border-radius:3px;background:linear-gradient(var(--marker,#fbe49a),var(--marker,#fbe49a)) no-repeat 0 60%/100% 78%;color:inherit}"
+    },
+    {
+      "name": "Review Card",
+      "kind": "card",
+      "refersTo": "review-card",
+      "description": "The app's ask-only-when-unsure card: value to confirm, one source line, Confirm (ink) and Dismiss (white) capsules.",
+      "html": "<div class=\"ds-review\"><div class=\"ds-review-title\"><p>Loop in the legal team</p><span>Thu</span></div><div class=\"ds-evidence\"><span class=\"ds-source-icon\"><svg class=\"ds-glyph\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M6.22951 6.10387C6.60251 6.40687 6.74251 6.38387 7.44351 6.33687L14.051 5.94037C14.191 5.94037 14.0745 5.80037 14.028 5.77737L12.93 4.98387C12.72 4.82087 12.4395 4.63387 11.9025 4.68037L5.50501 5.14737C5.27201 5.17037 5.22501 5.28737 5.31801 5.38037L6.22951 6.10387ZM6.62601 7.64387V14.5959C6.62601 14.9694 6.81251 15.1094 7.23301 15.0859L14.4945 14.6659C14.915 14.6429 14.962 14.3859 14.962 14.0824V7.17687C14.962 6.87387 14.8455 6.71037 14.588 6.73337L6.99951 7.17687C6.71951 7.20037 6.62601 7.34087 6.62601 7.64387ZM13.7945 8.01637C13.841 8.22637 13.7945 8.43637 13.5845 8.46037L13.2345 8.53037V13.6624C12.9305 13.8259 12.6505 13.9194 12.417 13.9194C12.043 13.9194 11.9495 13.8024 11.6695 13.4529L9.381 9.85986V13.3359L10.105 13.4999C10.105 13.4999 10.105 13.9199 9.521 13.9199L7.91 14.0129C7.8635 13.9199 7.91 13.6864 8.0735 13.6399L8.4935 13.5234V8.92687L7.911 8.87987C7.864 8.66987 7.981 8.36687 8.3075 8.34337L10.0355 8.22687L12.4175 11.8664V8.64637L11.81 8.57687C11.7635 8.31987 11.95 8.13337 12.1835 8.11037L13.7945 8.01637ZM4.96801 4.51737L11.623 4.02738C12.44 3.95738 12.6505 4.00388 13.164 4.37738L15.2885 5.87037C15.6385 6.12687 15.7555 6.19687 15.7555 6.47687V14.6659C15.7555 15.1789 15.569 15.4829 14.9155 15.5289L7.18651 15.9959C6.69651 16.0194 6.46251 15.9494 6.20551 15.6224L4.64101 13.5924C4.36101 13.2189 4.24451 12.9394 4.24451 12.6124V5.33337C4.24451 4.91387 4.43151 4.56337 4.96801 4.51737Z\"/></svg></span><div><p class=\"ds-evidence-quote\">“Can your legal team join the review?”</p><p class=\"ds-evidence-meta\">Sep 22 · Weekly sync</p></div></div><div class=\"ds-review-actions\"><span class=\"ds-review-confirm\">Confirm</span><span class=\"ds-review-dismiss\">Dismiss</span></div></div>",
+      "css": ".ds-review{box-sizing:border-box;display:flex;flex-direction:column;gap:12px;width:340px;max-width:100%;padding:16px;border-radius:18px;background:#f5f5f7;font-family:var(--font-app,-apple-system,BlinkMacSystemFont,\"SF Pro Text\",system-ui,\"Helvetica Neue\",Arial,sans-serif);color:#1d1d1f}.ds-review-title{display:flex;align-items:baseline;gap:12px}.ds-review-title p{flex:1;min-width:0;margin:0;font-size:17px;font-weight:600;line-height:22px;letter-spacing:-.374px}.ds-review-title span{color:#636366;font-size:15px;line-height:20px;letter-spacing:-.24px}.ds-review-actions{display:flex;gap:8px}.ds-review-actions span{box-sizing:border-box;display:flex;flex:1;align-items:center;justify-content:center;min-height:44px;padding:10px 0;border-radius:999px;font-size:17px;font-weight:600;line-height:22px;letter-spacing:-.374px}.ds-review-confirm{background:#1d1d1f;color:#fff}.ds-review-dismiss{background:#fff;color:#1d1d1f}.ds-glyph{display:block;width:100%;height:100%}.ds-evidence{display:flex;align-items:flex-start;gap:12px;font-family:var(--font-app,-apple-system,BlinkMacSystemFont,\"SF Pro Text\",system-ui,\"Helvetica Neue\",Arial,sans-serif);color:#1d1d1f}.ds-source-icon{box-sizing:border-box;flex:none;width:20px;height:20px;margin-top:1px;border:1px solid #e0e0e0;border-radius:5px;background:#fff;color:#1d1d1f;overflow:hidden}.ds-evidence-quote{margin:0;font-size:15px;line-height:20px;letter-spacing:-.24px}.ds-evidence-meta{margin:2px 0 0;color:#636366;font-size:13px;line-height:18px;letter-spacing:-.08px}.ds-marker{padding:0 2px;border-radius:3px;background:linear-gradient(var(--marker,#fbe49a),var(--marker,#fbe49a)) no-repeat 0 60%/100% 78%;color:inherit}"
+    },
+    {
+      "name": "Source Float",
+      "kind": "custom",
+      "refersTo": "source-tile",
+      "description": "A service tile with the line it could turn into a task, pinned to the edges of the grid-paper panel.",
+      "html": "<div class=\"ds-source-float\"><span class=\"ds-source-tile\"><svg class=\"ds-glyph\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path fill=\"currentColor\" transform=\"translate(4 4) scale(0.5)\" d=\"M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z\"/></svg></span><span class=\"ds-source-bubble\"><span>“Can you share feedback on the contract by Wednesday?”</span><span class=\"ds-source-meta\">Sep 23 · Jamie</span></span></div>",
+      "css": ".ds-source-float{display:flex;flex-direction:column;align-items:flex-end;gap:12px;width:260px;color:var(--text-primary,#1d1d1f)}.ds-source-tile{display:grid;place-items:center;width:64px;height:64px;border-radius:16px;background:#fff;box-shadow:var(--shadow-float,0 1px 2px rgba(40,30,15,.08),0 16px 40px -12px rgba(40,30,15,.26))}.ds-source-tile .ds-glyph{width:32px;height:32px}.ds-source-bubble{display:flex;flex-direction:column;gap:2px;max-width:224px;margin-right:32px;padding:10px 14px;border-radius:12px;background:var(--fill-inverse,#1d1d1f);box-shadow:var(--shadow-float,0 1px 2px rgba(40,30,15,.08),0 16px 40px -12px rgba(40,30,15,.26));color:var(--text-inverse,#fff);font:400 14px/19px var(--font-app,-apple-system,BlinkMacSystemFont,\"SF Pro Text\",system-ui,\"Helvetica Neue\",Arial,sans-serif);letter-spacing:-.15px}.ds-source-meta{color:rgba(255,255,255,.64);font-size:12px;line-height:16px;letter-spacing:0}.ds-glyph{display:block;width:100%;height:100%}"
+    },
+    {
+      "name": "Grid-Paper Sources Panel",
+      "kind": "custom",
+      "refersTo": "sources-panel",
+      "description": "The pinned Slite element: a 28px grid-paper panel with the ink mark tile, title and paragraph centered. The only grid on the site.",
+      "html": "<section class=\"ds-panel\"><span class=\"ds-panel-mark\"><svg class=\"ds-panel-mark-svg\" viewBox=\"0 0 72.025 51.025\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M72.0125 0.0125H44.8125C27.1425 0.0125 12.8125 14.3425 12.8125 32.0125V36.7125H20.8125V32.0125C20.8125 18.7525 31.5525 8.0125 44.8125 8.0125H72.0125V0.0125Z\"/><path fill=\"currentColor\" d=\"M0.0125 51.0125H27.2125C44.8825 51.0125 59.2125 36.6825 59.2125 19.0125V14.3125H51.2125V19.0125C51.2125 32.2725 40.4725 43.0125 27.2125 43.0125H0.0125V51.0125Z\"/></svg></span><h2>Every promise, wherever you made it.</h2><p>Connect Notion, Google, and Slack, and Taskforce reads each new meeting note, message, and email.</p></section>",
+      "css": ".ds-panel{box-sizing:border-box;display:flex;flex-direction:column;align-items:center;gap:20px;max-width:640px;padding:96px 32px;border:1px solid rgba(60,44,24,.12);border-radius:24px;background-color:var(--bg-canvas,#fcf9f4);background-image:linear-gradient(var(--grid-line,rgba(60,44,24,.1)) 1px,transparent 1px),linear-gradient(90deg,var(--grid-line,rgba(60,44,24,.1)) 1px,transparent 1px);background-position:center;background-size:28px 28px;color:var(--text-primary,#1d1d1f);text-align:center;font-family:var(--font-brand,\"IBM Plex Sans KR\",-apple-system,BlinkMacSystemFont,\"Apple SD Gothic Neo\",\"Noto Sans KR\",sans-serif)}.ds-panel-mark{display:grid;place-items:center;width:64px;height:64px;border-radius:16px;background:var(--fill-inverse,#1d1d1f);color:#fff;box-shadow:var(--shadow-float,0 1px 2px rgba(40,30,15,.08),0 16px 40px -12px rgba(40,30,15,.26))}.ds-panel-mark-svg{width:34px;height:24px}.ds-panel h2{margin:0;font-size:40px;font-weight:500;line-height:48px;letter-spacing:-.022em;text-wrap:balance}.ds-panel p{max-width:480px;margin:0;color:var(--text-secondary,#67625b);font-size:17px;line-height:27px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Highlighted Line",
+    "overview": "The page shows one thing over and over: a line someone said, marked in yellow, and the task it became. Everything else stays out of that line's way. A warm cream canvas (`#fcf9f4`) carries sand cards, a grid-paper panel and plain ink type; the layout is slite.com's, pinned by the user, and the materials are Taskforce's: ink capsule buttons, IBM Plex Sans KR at medium weight, one off-blue, and the marker-yellow highlighter. The only hand-drawn gesture is a loop around one headline word.\n\nThe site has two typographic tracks. The page speaks in the Brand track (IBM Plex Sans KR). Inside pictures of the product (`.app-ui`, `.hero-demo`) the app speaks in its own track: SF Pro and the app's light tokens, replicated as they ship. The two never mix in one element.\n\nMotion is CSS only, in the manner of apple.com: a load sequence in the hero, then scroll-tied movement per section. It is an enhancement. Where it is unsupported, or the visitor asks for reduced motion, every element is simply there.",
+    "keyCharacteristics": [
+      "Warm neutrals only on the page; the cool grays (`#636366`) live inside app replicas.",
+      "One action: an ink capsule. A status label (\"Coming soon\") is sand, not ink.",
+      "Depth by tonal layering (cream, sand, white); shadows only on things that float over something else.",
+      "The yellow highlighter is the page's only bright colour; off-blue appears in one place, as a faint wash.",
+      "Headings weigh 500, not bold. Body is 17/26.",
+      "No eyebrow labels above headings, no customer logos, testimonials, pricing or badges (none are real)."
+    ],
+    "rules": [
+      {
+        "name": "The One Blue Rule",
+        "body": "Off-blue is the launcher's selected row, one place per screen. It never appears on buttons, links, icons, the logo or the marker.",
+        "section": "colors"
+      },
+      {
+        "name": "The Marker Rule",
+        "body": "Marker yellow appears only where a source line is tied to its task, with the same highlight on both ends. It is not a general accent, badge or button colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Warm Page, Cool App Rule",
+        "body": "Page text and lines are warm (`#67625b`, brown-tinted hairlines). Cool grays (`#636366`, `#e0e0e0`) belong only to app replicas, because that is what the app ships.",
+        "section": "colors"
+      },
+      {
+        "name": "The Medium Display Rule",
+        "body": "Headings are weight 500 at every size; 600 is for buttons, the wordmark and small titles; body is 400. No 700 in the Brand track (the note-window title is SF Pro 700, a replica).",
+        "section": "typography"
+      },
+      {
+        "name": "The Keep-All Rule",
+        "body": "Korean text does not break inside words (`word-break: keep-all` under `:lang(ko)`); headings use `text-wrap: balance`.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tightening Rule",
+        "body": "Negative tracking grows with size (-0.008em at 20px to -0.028em at 68px) and stops well above -0.04em.",
+        "section": "typography"
+      },
+      {
+        "name": "The Float-Only Rule",
+        "body": "A shadow means the thing sits above another surface. Cards, buttons and text never get one. Shadows are warm brown (`40, 30, 15`), never gray or black-neutral.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Clip Rule",
+        "body": "A container that holds scroll-animated children uses `overflow: clip`, never `hidden`. Hidden makes the container a scroll container, and the child's view timeline then tracks the card instead of the page. Claim cards and the sources panel both use clip.",
+        "section": "components"
+      },
+      {
+        "name": "The Resting-State Rule",
+        "body": "Animations are written as from-only keyframes with `both` fill, so the resting CSS is the finished, visible state. Never hide an element in base CSS and reveal it with script.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "**Do** keep the page on cream (`#fcf9f4`), sand (`#f5ede2`) and white, with ink (`#1d1d1f`) for type and actions.",
+      "**Do** make every action an ink capsule; use the sand status label when there is nothing to click yet.",
+      "**Do** tie a source line to its task with the same marker highlight on both ends.",
+      "**Do** end each claim card in a piece of the app, replicated with the app's own tokens under `.app-ui`.",
+      "**Do** show services as their glyphs, never as names in text.",
+      "**Do** keep to one motion vocabulary (blur-rise, draw, sweep, gather, light-up) on the shared ease-out."
+    ],
+    "donts": [
+      "**Don't** put a small label (eyebrow, kicker) above a section title, or add section numbers.",
+      "**Don't** use off-blue anywhere except the launcher's selected row, and never on the logo.",
+      "**Don't** use Mono for anything but dates, numbers and shortcuts, and never on Korean text.",
+      "**Don't** add customer logos, testimonials, pricing or compliance badges; there is no real proof to show.",
+      "**Don't** put a shadow on a card, button or text; a shadow means the object floats.",
+      "**Don't** mix tracks: no SF Pro on page headings, no IBM Plex inside an app replica.",
+      "**Don't** use bold (700) in the Brand track, or Slite's orange."
+    ]
+  }
+}
