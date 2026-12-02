@@ -1,0 +1,107 @@
+fps 24  frames 1-240  lens 28.0mm
+f001 t=0.00s  pos=(-1.4, 0.0, 3000.0)  rot_deg=(90, -0, -90)  lens=28
+f013 t=0.50s  pos=(-0.6, 0.0, 3000.0)  rot_deg=(90, -0, -90)  lens=28
+f025 t=1.00s  pos=(1.7, 0.0, 3000.0)  rot_deg=(90, -0, -90)  lens=28
+f037 t=1.50s  pos=(5.0, 0.0, 3000.0)  rot_deg=(90, -0, -90)  lens=28
+f049 t=2.00s  pos=(9.1, 0.0, 3000.0)  rot_deg=(90, -0, -90)  lens=28
+f061 t=2.50s  pos=(13.5, 0.0, 3000.0)  rot_deg=(89, -0, -90)  lens=28
+f073 t=3.00s  pos=(17.9, 0.0, 3000.0)  rot_deg=(89, -0, -90)  lens=28
+f085 t=3.50s  pos=(21.9, 0.0, 3000.0)  rot_deg=(89, -0, -90)  lens=28
+f097 t=4.00s  pos=(25.2, 0.0, 3000.0)  rot_deg=(88, -0, -90)  lens=28
+f109 t=4.50s  pos=(27.6, 0.0, 2993.2)  rot_deg=(72, -0, -90)  lens=28
+f121 t=5.00s  pos=(29.1, 0.0, 2978.9)  rot_deg=(41, -0, -90)  lens=28
+f133 t=5.50s  pos=(29.8, 0.0, 2962.3)  rot_deg=(12, -0, -90)  lens=28
+f145 t=6.00s  pos=(30.0, 0.0, 2949.2)  rot_deg=(0, -0, -90)  lens=28
+f157 t=6.50s  pos=(30.0, 0.0, 2942.1)  rot_deg=(0, -0, -90)  lens=28
+f169 t=7.00s  pos=(30.0, 0.0, 2935.4)  rot_deg=(0, -0, -90)  lens=28
+f181 t=7.50s  pos=(30.0, 0.0, 2921.8)  rot_deg=(0, -0, -90)  lens=28
+f193 t=8.00s  pos=(30.0, 0.0, 2894.1)  rot_deg=(0, -0, -90)  lens=28
+f205 t=8.50s  pos=(30.0, 0.0, 2843.4)  rot_deg=(0, -0, -90)  lens=28
+f217 t=9.00s  pos=(30.0, 0.0, 2574.0)  rot_deg=(0, -0, -90)  lens=28
+f229 t=9.50s  pos=(30.0, 0.0, 2185.7)  rot_deg=(0, -0, -90)  lens=28
+
+objects:
+  Airplane_Wing
+  Cabin_Floor
+  Cabin_Seat_Back
+  Cabin_Wall_Bottom
+  Cabin_Wall_Left
+  Cabin_Wall_Right
+  Cabin_Wall_Top
+  Camera
+  Cloud_Deck_00
+  Cloud_Deck_01
+  Cloud_Deck_02
+  Cloud_Deck_03
+  Cloud_Deck_04
+  Cloud_Deck_05
+  Cloud_Deck_06
+  Cloud_Deck_07
+  Cloud_Deck_08
+  Cloud_Deck_09
+  Cloud_Deck_10
+  Cloud_Deck_11
+  Cloud_Deck_12
+  Cloud_Deck_13
+  Cloud_Deck_14
+  Cloud_Deck_15
+  Cloud_Deck_16
+  Cloud_Deck_17
+  Cloud_Deck_18
+  Cloud_Deck_19
+  Cloud_Deck_20
+  Cloud_Deck_21
+  Cloud_Deck_22
+  Cloud_Deck_23
+  Cloud_Deck_24
+  Cloud_Deck_25
+  Cloud_Deck_26
+  Cloud_Deck_27
+  Cloud_Deck_28
+  Cloud_Deck_29
+  Cloud_Deck_30
+  Cloud_Deck_31
+  Cloud_Deck_32
+  Cloud_Deck_33
+  Cloud_Deck_34
+  Cloud_Deck_35
+  Cloud_Deck_36
+  Cloud_Deck_37
+  Cloud_Deck_38
+  Cloud_Deck_39
+  Cloud_Deck_40
+  Cloud_Deck_41
+  Cloud_Deck_42
+  Cloud_Deck_43
+  Cloud_Deck_44
+  Cloud_Parting_00
+  Cloud_Parting_01
+  Cloud_Parting_02
+  Cloud_Parting_03
+  Cloud_Parting_04
+  Cloud_Parting_05
+  Cloud_Parting_06
+  Cloud_Parting_07
+  Fade_To_White_Card
+  Ground_Hill_00
+  Ground_Hill_01
+  Ground_Hill_02
+  Ground_Hill_03
+  Ground_Hill_04
+  Ground_Hill_05
+  Ground_Hill_06
+  Ground_Hill_07
+  Ground_Hill_08
+  Ground_Hill_09
+  Ground_Land
+  Ground_River
+  Light
+  Mountain_Peak
+  Mountain_Shoulder
+  Mountain_SnowCap
+  Scene_Sun
+  Window_Frame_Bottom
+  Window_Frame_Left
+  Window_Frame_Right
+  Window_Frame_Top
+  Window_Shot_Camera

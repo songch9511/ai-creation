@@ -1,0 +1,12 @@
+# Other repositories and local tool state that sit beside the works
+artlist-blender-addon/
+.claude/
+.omc/
+**/.impeccable/hook.cache.json
+
+# Run logs and Blender backups
+*.log
+*.exit
+*.blend1
+
+.DS_Store

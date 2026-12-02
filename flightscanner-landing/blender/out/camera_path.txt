@@ -1,0 +1,88 @@
+fps 24  frames 1-240  lens 24.0mm
+f001 t=0.00s  pos=(-1.6, -350.7, 220.1)  rot_deg=(88, -0, -35)  lens=24
+f013 t=0.50s  pos=(-1.5, -350.6, 220.1)  rot_deg=(88, -0, -32)  lens=24
+f025 t=1.00s  pos=(-1.2, -350.5, 220.1)  rot_deg=(89, -0, -26)  lens=24
+f037 t=1.50s  pos=(-0.9, -350.2, 220.2)  rot_deg=(89, -0, -18)  lens=24
+f049 t=2.00s  pos=(-0.5, -350.0, 220.2)  rot_deg=(90, -0, -10)  lens=24
+f061 t=2.50s  pos=(-0.3, -349.7, 220.2)  rot_deg=(90, -0, -5)  lens=24
+f073 t=3.00s  pos=(-0.1, -349.4, 220.2)  rot_deg=(90, -0, -2)  lens=24
+f085 t=3.50s  pos=(-0.0, -349.1, 220.2)  rot_deg=(89, -0, -1)  lens=24
+f097 t=4.00s  pos=(-0.0, -348.8, 220.2)  rot_deg=(89, -0, -0)  lens=24
+f109 t=4.50s  pos=(-0.0, -348.4, 220.2)  rot_deg=(88, -0, -0)  lens=24
+f121 t=5.00s  pos=(0.0, -347.9, 220.3)  rot_deg=(87, -0, 0)  lens=24
+f133 t=5.50s  pos=(0.0, -347.0, 220.4)  rot_deg=(86, -0, 0)  lens=24
+f145 t=6.00s  pos=(0.0, -345.1, 220.5)  rot_deg=(85, -0, 0)  lens=24
+f157 t=6.50s  pos=(0.0, -341.9, 220.6)  rot_deg=(83, -0, 0)  lens=24
+f169 t=7.00s  pos=(0.0, -337.0, 220.6)  rot_deg=(80, -0, 0)  lens=24
+f181 t=7.50s  pos=(0.0, -330.1, 219.3)  rot_deg=(77, -0, 0)  lens=24
+f193 t=8.00s  pos=(0.0, -322.0, 215.6)  rot_deg=(73, -0, 0)  lens=24
+f205 t=8.50s  pos=(0.0, -313.8, 210.8)  rot_deg=(69, -0, 0)  lens=24
+f217 t=9.00s  pos=(0.0, -306.6, 206.0)  rot_deg=(66, -0, 0)  lens=24
+f229 t=9.50s  pos=(0.0, -301.7, 202.3)  rot_deg=(64, -0, 0)  lens=24
+
+objects:
+  BigBen_Belfry
+  BigBen_ClockFace_1
+  BigBen_ClockFace_2
+  BigBen_ClockFace_3
+  BigBen_ClockFace_4
+  BigBen_ClockStage
+  BigBen_Shaft
+  BigBen_Spire
+  CAM_Jet_Reveal
+  Camera
+  Central_Lobby_Spire
+  City_Ground
+  Jet_Cabin_Bulkhead_Front
+  Jet_Cabin_Bulkhead_Rear
+  Jet_Cabin_Floor
+  Jet_Cabin_Table
+  Jet_Cheatline_Stripe
+  Jet_Engine_Left
+  Jet_Engine_Right
+  Jet_Fuselage
+  Jet_Nose
+  Jet_Root
+  Jet_Seat_L1_Back
+  Jet_Seat_L1_Base
+  Jet_Seat_L2_Back
+  Jet_Seat_L2_Base
+  Jet_Seat_L3_Back
+  Jet_Seat_L3_Base
+  Jet_Seat_R1_Back
+  Jet_Seat_R1_Base
+  Jet_Seat_R2_Back
+  Jet_Seat_R2_Base
+  Jet_Seat_R3_Back
+  Jet_Seat_R3_Base
+  Jet_Tail_Fin
+  Jet_Tail_Stabiliser
+  Jet_Tailcone
+  Jet_Window_Cutter_1
+  Jet_Window_Cutter_2
+  Jet_Window_Cutter_3
+  Jet_Window_Cutter_4
+  Jet_Window_Cutter_5
+  Jet_Window_Cutter_6
+  Jet_Window_Cutter_7
+  Jet_Wing_Left
+  Jet_Wing_Right
+  Light
+  London_Eye_Support
+  London_Eye_Wheel
+  Palace_Roof
+  Palace_Westminster
+  SUN_Key
+  Skyline_Shard
+  Skyline_Tower_1
+  Skyline_Tower_2
+  Skyline_Tower_3
+  Skyline_Tower_4
+  Thames_River
+  Victoria_Tower
+  Westminster_Bridge
+  Westminster_Bridge_Pier_1
+  Westminster_Bridge_Pier_2
+  Westminster_Bridge_Pier_3
+  Westminster_Bridge_Pier_4
+  Westminster_Bridge_Pier_5

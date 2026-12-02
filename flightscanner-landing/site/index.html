@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flightscanner · Book your journey</title>
+<meta name="description" content="Pick London or Tokyo, then scroll to leave the cabin through the window and fly in.">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero-poster.jpg">
+<link rel="stylesheet" href="flight.css">
+<script>
+  // One entry per destination. uiIn and whiteOut are scroll progress (0..1) through the flight:
+  // uiIn is when the camera has cleared the window frame, whiteOut is where a film that ends in cloud turns white.
+  window.TRIPS = {
+    london: {
+      city: "London", place: "London", flag: "gb", label: "Flight into London",
+      film: "assets/hero-scrub.mp4", poster: "assets/hero-poster.jpg", still: "assets/skyline.jpg",
+      alt: "London at night from the air: Big Ben lit beside the Thames, the Shard on the horizon",
+      uiIn: [0.27, 0.4]
+    },
+    tokyo: {
+      city: "Tokyo", place: "Tokyo", flag: "jp", label: "Flight into Tokyo", day: true,
+      film: "assets/tokyo/hero-scrub.mp4", poster: "assets/tokyo/hero-poster.jpg", still: "assets/tokyo/skyline.jpg",
+      alt: "A snow-capped volcano rising above the clouds at sunrise, seen past an airliner wing",
+      uiIn: [0.16, 0.3], whiteOut: [0.9, 1]
+    }
+  };
+  // Apply ?to=tokyo before the first paint, so the right first frame and theme show straight away.
+  (function () {
+    var key = new URLSearchParams(location.search).get("to");
+    if (!Object.prototype.hasOwnProperty.call(TRIPS, key)) key = "london";
+    var trip = TRIPS[key];
+    var root = document.documentElement;
+    root.dataset.trip = key;
+    root.classList.toggle("day", !!trip.day);
+    root.style.setProperty("--poster", 'url("' + trip.poster + '")');
+    root.style.setProperty("--still", 'url("' + trip.still + '")');
+  })();
+</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="plane" viewBox="0 0 52 32">
+    <path fill="currentColor" d="M26 2c2.2 0 3.6 2.6 3.9 6.4l.3 3.3L50 15.4c1.2.2 2 1.2 2 2.3v1.1c0 .7-.6 1.2-1.3 1.1l-20.3-2-.5 6.2 5.3 3.2c.5.3.8.8.8 1.4v.9c0 .5-.5.9-1 .8L26 28.6l-9 1.8c-.5.1-1-.3-1-.8v-.9c0-.6.3-1.1.8-1.4l5.3-3.2-.5-6.2-20.3 2C.6 20 0 19.5 0 18.8v-1.1c0-1.1.8-2.1 2-2.3l19.8-3.7.3-3.3C22.4 4.6 23.8 2 26 2z"/>
+  </symbol>
+</svg>
+
+<main>
+  <section class="flight" id="flight" aria-label="Flight into London">
+    <div class="stage" id="stage">
+      <video id="film" muted playsinline preload="auto" poster="assets/hero-poster.jpg" aria-hidden="true" tabindex="-1"></video>
+
+      <div class="whiteout" aria-hidden="true"></div>
+      <div class="veil" aria-hidden="true"></div>
+
+      <header class="nav">
+        <a class="brand" href="#flight" aria-label="Flightscanner home">
+          <svg aria-hidden="true"><use href="#plane"/></svg>Flightscanner
+        </a>
+        <nav class="tabs" aria-label="Primary">
+          <a href="#flight" aria-current="page">Flights</a>
+          <a href="#experience">Hotels</a>
+          <a href="#experience">Car</a>
+          <a href="#experience">About</a>
+        </nav>
+        <a class="bookings" href="#booking">Your Bookings <i aria-hidden="true"></i></a>
+      </header>
+
+      <form class="booking" id="booking" onsubmit="return false" aria-labelledby="booking-title">
+        <header>
+          <h1 id="booking-title">Book your journey now</h1>
+          <svg aria-hidden="true"><use href="#plane"/></svg>
+        </header>
+        <div class="fields">
+          <label class="field"><span>Departing</span>
+            <select class="fr" name="from">
+              <option>Paris</option><option>Lyon</option><option>Nice</option>
+            </select>
+          </label>
+          <label class="field"><span>Destination</span>
+            <select class="gb" name="to">
+              <option value="london">London</option><option value="tokyo">Tokyo</option>
+            </select>
+          </label>
+          <label class="field"><span>Dates</span>
+            <select class="plain chev" name="dates">
+              <option>Feb 12th - 18th</option><option>Feb 19th - 25th</option><option>Mar 5th - 11th</option>
+            </select>
+          </label>
+          <button class="btn" type="submit">Book</button>
+        </div>
+      </form>
+
+      <div class="hint" aria-hidden="true">Scroll<b></b></div>
+      <div class="loading" aria-hidden="true"><b></b></div>
+    </div>
+  </section>
+
+  <div class="after">
+    <section class="experience" id="experience" aria-labelledby="experience-title">
+      <img src="assets/skyline.jpg" alt="London at night from the air: Big Ben lit beside the Thames, the Shard on the horizon" loading="lazy">
+      <h2 id="experience-title">Experience<br>London</h2>
+      <a class="btn" href="#booking">Explore the sights</a>
+    </section>
+    <footer>
+      <a class="brand" href="#flight"><svg aria-hidden="true"><use href="#plane"/></svg>Flightscanner</a>
+      <nav aria-label="Footer"><a href="#flight">Flights</a><a href="#experience">Hotels</a><a href="#experience">Car</a><a href="#experience">About</a></nav>
+      <span>Demo page. Scene blocked in Blender, generated with Seedance 2.5 on Artlist.</span>
+    </footer>
+  </div>
+</main>
+
+<script src="flight.js"></script>
+</body>
+</html>

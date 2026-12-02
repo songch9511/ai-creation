@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-01T14:44:22.333Z",
+        "reason": "Claude: false positive. The flagged child of section.experience is its absolutely positioned full-bleed background image; the text sits under 72px+ of top padding, checked in the browser at 1440 and 375 wide"
+      }
+    ]
+  }
+}
